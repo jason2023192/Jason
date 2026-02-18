@@ -1,0 +1,22 @@
+export const scenarioQuestions = [
+  'If you find HK$100 on the floor, what will you do?',
+  'How would you handle conflict with another helper?',
+  'What if employer asks for urgent overtime?',
+  'How do you react when child refuses to eat?',
+  'How do you protect elderly privacy at home?',
+  'What do you do when you break household equipment?',
+  'How will you report health problems quickly?',
+  'How do you organize daily task priorities?',
+  'How do you handle homesickness and stress?',
+  'How would you respond to unfair criticism?',
+  'What is your approach to food safety?',
+  'How do you keep employer data confidential?',
+  'How do you manage phone usage during work?',
+  'What is your method for following instructions?',
+  'How do you handle emergency situations?',
+  'How do you build trust with children?',
+  'How do you communicate if language barrier appears?',
+  'How do you adapt to different religious practices?',
+  'How do you avoid borrowing money irresponsibly?',
+  'What is your long-term career goal as helper?'
+];
